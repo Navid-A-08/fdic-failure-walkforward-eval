@@ -1,0 +1,128 @@
+"""Locked first-slice protocol constants.
+
+Values here must match PRE_REGISTRATION.md. Do not retune them after seeing
+later-year confirmatory results.
+"""
+
+from __future__ import annotations
+
+from datetime import date
+
+HEADLINE_LAG_DAYS = 60
+ROBUSTNESS_LAG_DAYS = 45
+HORIZON_DAYS = 365
+
+FIRST_FINANCIALS_REPDTE = date(1992, 3, 31)  # 1992Q1
+FIRST_ORIGIN_DATE = date(2001, 1, 1)
+
+PRIMARY_COST_RATIO = 20.0
+SENSITIVITY_COST_RATIO = 10.0
+PRIMARY_PROB_THRESHOLD = 1.0 / (1.0 + PRIMARY_COST_RATIO)  # 1/21
+SENSITIVITY_PROB_THRESHOLD = 1.0 / (1.0 + SENSITIVITY_COST_RATIO)  # 1/11
+
+PRIMARY_RESTYPE = "Failure"
+ASSISTANCE_RESTYPE = "Assistance"
+
+BANNED_FEATURE_FIELDS = ("COST", "QBFDEP", "QBFASSET")
+
+FAILURE_FETCH_FIELDS = (
+    "CERT",
+    "FAILDATE",
+    "FAILYR",
+    "RESTYPE",
+    "RESTYPE1",
+    "NAME",
+    "CITYST",
+    "CITY",
+    "PSTALP",
+    "COST",
+    "QBFDEP",
+    "QBFASSET",
+)
+
+FINANCIAL_FETCH_FIELDS = (
+    "CERT",
+    "REPDTE",
+    "RISDATE",
+    "ASSET",
+    "EQ",
+    "NETINC",
+    "DEP",
+    "BRO",
+    "CHBAL",
+    "NALNLS",
+    "NAASSET",
+    "NTLNLS",
+    "NTLNLSQ",
+    "LNRECONS",
+    "INTAN",
+    "EQR",
+    "ROA",
+    "ROAQ",
+    "DEPR",
+    "BROR",
+    "CHBALR",
+    "EEFFR",
+    "NAASSETR",
+    "NTLNLSCOR",
+    "NTLNLSCOQR",
+    "LNRECONSR",
+    "INTANR",
+)
+
+IDENTIFIER_FIELDS = ("CERT", "REPDTE", "RISDATE")
+
+LOCKED_MODEL_FEATURES = (
+    "EQR",
+    "ROAQ",
+    "DEPR",
+    "BROR",
+    "CHBALR",
+    "EEFFR",
+    "NAASSETR",
+    "NTLNLSCOR",
+    "LNRECONSR",
+    "INTANR",
+    "log_asset",
+)
+
+RATIO_RULE_FEATURES = ("EQR", "NAASSETR", "BROR")
+REQUIRED_ELIGIBILITY_FEATURES = ("EQR",)
+MISSINGNESS_DROP_THRESHOLD = 0.25
+
+FEATURE_FALLBACKS = {
+    "ROAQ": "ROA",
+    "NTLNLSCOR": "NTLNLSCOQR",
+}
+
+RANDOM_SEED = 20261127
+
+LOGIT_C_GRID = (0.01, 0.1, 1.0, 10.0)
+LOGIT_DEFAULT_C = 1.0
+LOGIT_MAX_ITER = 2000
+LOGIT_N_FOLDS = 3
+
+BOOSTER_LEARNING_RATE = 0.05
+BOOSTER_N_ESTIMATORS = 200
+BOOSTER_MAX_DEPTH = 4
+BOOSTER_SUBSAMPLE = 0.8
+BOOSTER_COLSAMPLE = 0.8
+BOOSTER_NUM_LEAVES_GRID = (15, 31)
+BOOSTER_MIN_CHILD_SAMPLES_GRID = (50, 200)
+BOOSTER_DEFAULT_NUM_LEAVES = 15
+BOOSTER_DEFAULT_MIN_CHILD_SAMPLES = 100
+BOOSTER_MIN_VAL_POSITIVES = 5
+BOOSTER_VAL_TAIL_FRACTION = 0.20
+
+RATIO_WEIGHT_EQR = -1.0
+RATIO_WEIGHT_NAASSETR = 1.0
+RATIO_WEIGHT_BROR = 0.5
+RATIO_QUANTILE_START = 50
+RATIO_QUANTILE_END = 99
+
+ERA_BOUNDS = (
+    ("pre-2008", None, date(2008, 1, 1)),
+    ("2008-2012", date(2008, 1, 1), date(2013, 1, 1)),
+    ("2013-2019", date(2013, 1, 1), date(2020, 1, 1)),
+    ("2020-onward", date(2020, 1, 1), None),
+)

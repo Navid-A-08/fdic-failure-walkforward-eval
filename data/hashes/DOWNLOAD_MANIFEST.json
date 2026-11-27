@@ -1,0 +1,3247 @@
+{
+  "source": "Official FDIC BankFind Failures and Financials APIs",
+  "documentation": "https://api.fdic.gov/banks/docs/",
+  "failures_url": "https://api.fdic.gov/banks/failures",
+  "financials_url": "https://api.fdic.gov/banks/financials",
+  "attribution": "Data are official public records of the FDIC. This project is not affiliated with or endorsed by the FDIC or the FFIEC. No agency seals are used. This project does not claim worldwide CC0 status for the data.",
+  "retrieval_utc": "2026-11-26T22:01:29+00:00",
+  "retrieval_asia_tehran": "2026-11-27T01:31:29+03:30",
+  "as_of_date_utc": "2026-11-26",
+  "as_of_date_asia_tehran": "2026-11-27",
+  "n_failures_rows": 4117,
+  "n_financials_rows": 1144778,
+  "failures_meta": {
+    "total": 4117,
+    "parameters": {
+      "filters": "",
+      "fields": "CERT,FAILDATE,FAILYR,RESTYPE,RESTYPE1,NAME,CITYST,CITY,PSTALP,COST,QBFDEP,QBFASSET",
+      "limit": "10000",
+      "offset": "0"
+    },
+    "index": {
+      "name": "failures_1795533373234",
+      "createTimestamp": "2026-11-24T15:16:13Z"
+    }
+  },
+  "rate_limit_header_failures": {
+    "x-ratelimit-limit": "20",
+    "x-ratelimit-remaining": "19"
+  },
+  "rate_limit_header_financials": {
+    "x-ratelimit-limit": "20",
+    "x-ratelimit-remaining": "19"
+  },
+  "financials_quarters": [
+    {
+      "repdte": "19920331",
+      "meta": {
+        "total": 14473,
+        "parameters": {
+          "filters": "REPDTE:19920331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 14473
+    },
+    {
+      "repdte": "19920630",
+      "meta": {
+        "total": 14327,
+        "parameters": {
+          "filters": "REPDTE:19920630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 14327
+    },
+    {
+      "repdte": "19920930",
+      "meta": {
+        "total": 14194,
+        "parameters": {
+          "filters": "REPDTE:19920930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 14194
+    },
+    {
+      "repdte": "19921231",
+      "meta": {
+        "total": 14027,
+        "parameters": {
+          "filters": "REPDTE:19921231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 14027
+    },
+    {
+      "repdte": "19930331",
+      "meta": {
+        "total": 13861,
+        "parameters": {
+          "filters": "REPDTE:19930331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 13861
+    },
+    {
+      "repdte": "19930630",
+      "meta": {
+        "total": 13696,
+        "parameters": {
+          "filters": "REPDTE:19930630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 13696
+    },
+    {
+      "repdte": "19930930",
+      "meta": {
+        "total": 13545,
+        "parameters": {
+          "filters": "REPDTE:19930930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 13545
+    },
+    {
+      "repdte": "19931231",
+      "meta": {
+        "total": 13389,
+        "parameters": {
+          "filters": "REPDTE:19931231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 13389
+    },
+    {
+      "repdte": "19940331",
+      "meta": {
+        "total": 13231,
+        "parameters": {
+          "filters": "REPDTE:19940331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 13231
+    },
+    {
+      "repdte": "19940630",
+      "meta": {
+        "total": 13056,
+        "parameters": {
+          "filters": "REPDTE:19940630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 13056
+    },
+    {
+      "repdte": "19940930",
+      "meta": {
+        "total": 12883,
+        "parameters": {
+          "filters": "REPDTE:19940930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 12883
+    },
+    {
+      "repdte": "19941231",
+      "meta": {
+        "total": 12709,
+        "parameters": {
+          "filters": "REPDTE:19941231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 12709
+    },
+    {
+      "repdte": "19950331",
+      "meta": {
+        "total": 12463,
+        "parameters": {
+          "filters": "REPDTE:19950331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 12463
+    },
+    {
+      "repdte": "19950630",
+      "meta": {
+        "total": 12355,
+        "parameters": {
+          "filters": "REPDTE:19950630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 12355
+    },
+    {
+      "repdte": "19950930",
+      "meta": {
+        "total": 12217,
+        "parameters": {
+          "filters": "REPDTE:19950930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 12217
+    },
+    {
+      "repdte": "19951231",
+      "meta": {
+        "total": 12077,
+        "parameters": {
+          "filters": "REPDTE:19951231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 12077
+    },
+    {
+      "repdte": "19960331",
+      "meta": {
+        "total": 11953,
+        "parameters": {
+          "filters": "REPDTE:19960331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 11953
+    },
+    {
+      "repdte": "19960630",
+      "meta": {
+        "total": 11774,
+        "parameters": {
+          "filters": "REPDTE:19960630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 11774
+    },
+    {
+      "repdte": "19960930",
+      "meta": {
+        "total": 11655,
+        "parameters": {
+          "filters": "REPDTE:19960930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 11655
+    },
+    {
+      "repdte": "19961231",
+      "meta": {
+        "total": 11561,
+        "parameters": {
+          "filters": "REPDTE:19961231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 11561
+    },
+    {
+      "repdte": "19970331",
+      "meta": {
+        "total": 11456,
+        "parameters": {
+          "filters": "REPDTE:19970331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 11456
+    },
+    {
+      "repdte": "19970630",
+      "meta": {
+        "total": 11285,
+        "parameters": {
+          "filters": "REPDTE:19970630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 11285
+    },
+    {
+      "repdte": "19970930",
+      "meta": {
+        "total": 11154,
+        "parameters": {
+          "filters": "REPDTE:19970930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 11154
+    },
+    {
+      "repdte": "19971231",
+      "meta": {
+        "total": 11046,
+        "parameters": {
+          "filters": "REPDTE:19971231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 11046
+    },
+    {
+      "repdte": "19980331",
+      "meta": {
+        "total": 10908,
+        "parameters": {
+          "filters": "REPDTE:19980331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10908
+    },
+    {
+      "repdte": "19980630",
+      "meta": {
+        "total": 10840,
+        "parameters": {
+          "filters": "REPDTE:19980630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10840
+    },
+    {
+      "repdte": "19980930",
+      "meta": {
+        "total": 10747,
+        "parameters": {
+          "filters": "REPDTE:19980930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10747
+    },
+    {
+      "repdte": "19981231",
+      "meta": {
+        "total": 10584,
+        "parameters": {
+          "filters": "REPDTE:19981231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10584
+    },
+    {
+      "repdte": "19990331",
+      "meta": {
+        "total": 10515,
+        "parameters": {
+          "filters": "REPDTE:19990331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10515
+    },
+    {
+      "repdte": "19990630",
+      "meta": {
+        "total": 10451,
+        "parameters": {
+          "filters": "REPDTE:19990630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10451
+    },
+    {
+      "repdte": "19990930",
+      "meta": {
+        "total": 10395,
+        "parameters": {
+          "filters": "REPDTE:19990930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10395
+    },
+    {
+      "repdte": "19991231",
+      "meta": {
+        "total": 10344,
+        "parameters": {
+          "filters": "REPDTE:19991231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10344
+    },
+    {
+      "repdte": "20000331",
+      "meta": {
+        "total": 10274,
+        "parameters": {
+          "filters": "REPDTE:20000331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10274
+    },
+    {
+      "repdte": "20000630",
+      "meta": {
+        "total": 10225,
+        "parameters": {
+          "filters": "REPDTE:20000630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10225
+    },
+    {
+      "repdte": "20000930",
+      "meta": {
+        "total": 10112,
+        "parameters": {
+          "filters": "REPDTE:20000930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10112
+    },
+    {
+      "repdte": "20001231",
+      "meta": {
+        "total": 10020,
+        "parameters": {
+          "filters": "REPDTE:20001231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "10000"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 10020
+    },
+    {
+      "repdte": "20010331",
+      "meta": {
+        "total": 9940,
+        "parameters": {
+          "filters": "REPDTE:20010331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9940
+    },
+    {
+      "repdte": "20010630",
+      "meta": {
+        "total": 9863,
+        "parameters": {
+          "filters": "REPDTE:20010630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9863
+    },
+    {
+      "repdte": "20010930",
+      "meta": {
+        "total": 9818,
+        "parameters": {
+          "filters": "REPDTE:20010930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9818
+    },
+    {
+      "repdte": "20011231",
+      "meta": {
+        "total": 9731,
+        "parameters": {
+          "filters": "REPDTE:20011231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9731
+    },
+    {
+      "repdte": "20020331",
+      "meta": {
+        "total": 9634,
+        "parameters": {
+          "filters": "REPDTE:20020331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9634
+    },
+    {
+      "repdte": "20020630",
+      "meta": {
+        "total": 9579,
+        "parameters": {
+          "filters": "REPDTE:20020630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9579
+    },
+    {
+      "repdte": "20020930",
+      "meta": {
+        "total": 9527,
+        "parameters": {
+          "filters": "REPDTE:20020930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9527
+    },
+    {
+      "repdte": "20021231",
+      "meta": {
+        "total": 9464,
+        "parameters": {
+          "filters": "REPDTE:20021231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9464
+    },
+    {
+      "repdte": "20030331",
+      "meta": {
+        "total": 9424,
+        "parameters": {
+          "filters": "REPDTE:20030331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9424
+    },
+    {
+      "repdte": "20030630",
+      "meta": {
+        "total": 9379,
+        "parameters": {
+          "filters": "REPDTE:20030630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9379
+    },
+    {
+      "repdte": "20030930",
+      "meta": {
+        "total": 9348,
+        "parameters": {
+          "filters": "REPDTE:20030930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9348
+    },
+    {
+      "repdte": "20031231",
+      "meta": {
+        "total": 9296,
+        "parameters": {
+          "filters": "REPDTE:20031231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9296
+    },
+    {
+      "repdte": "20040331",
+      "meta": {
+        "total": 9229,
+        "parameters": {
+          "filters": "REPDTE:20040331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9229
+    },
+    {
+      "repdte": "20040630",
+      "meta": {
+        "total": 9190,
+        "parameters": {
+          "filters": "REPDTE:20040630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9190
+    },
+    {
+      "repdte": "20040930",
+      "meta": {
+        "total": 9134,
+        "parameters": {
+          "filters": "REPDTE:20040930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9134
+    },
+    {
+      "repdte": "20041231",
+      "meta": {
+        "total": 9084,
+        "parameters": {
+          "filters": "REPDTE:20041231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9084
+    },
+    {
+      "repdte": "20050331",
+      "meta": {
+        "total": 9040,
+        "parameters": {
+          "filters": "REPDTE:20050331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 9040
+    },
+    {
+      "repdte": "20050630",
+      "meta": {
+        "total": 8973,
+        "parameters": {
+          "filters": "REPDTE:20050630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8973
+    },
+    {
+      "repdte": "20050930",
+      "meta": {
+        "total": 8964,
+        "parameters": {
+          "filters": "REPDTE:20050930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8964
+    },
+    {
+      "repdte": "20051231",
+      "meta": {
+        "total": 8938,
+        "parameters": {
+          "filters": "REPDTE:20051231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8938
+    },
+    {
+      "repdte": "20060331",
+      "meta": {
+        "total": 8894,
+        "parameters": {
+          "filters": "REPDTE:20060331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8894
+    },
+    {
+      "repdte": "20060630",
+      "meta": {
+        "total": 8882,
+        "parameters": {
+          "filters": "REPDTE:20060630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8882
+    },
+    {
+      "repdte": "20060930",
+      "meta": {
+        "total": 8848,
+        "parameters": {
+          "filters": "REPDTE:20060930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8848
+    },
+    {
+      "repdte": "20061231",
+      "meta": {
+        "total": 8783,
+        "parameters": {
+          "filters": "REPDTE:20061231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8783
+    },
+    {
+      "repdte": "20070331",
+      "meta": {
+        "total": 8750,
+        "parameters": {
+          "filters": "REPDTE:20070331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8750
+    },
+    {
+      "repdte": "20070630",
+      "meta": {
+        "total": 8715,
+        "parameters": {
+          "filters": "REPDTE:20070630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8715
+    },
+    {
+      "repdte": "20070930",
+      "meta": {
+        "total": 8658,
+        "parameters": {
+          "filters": "REPDTE:20070930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8658
+    },
+    {
+      "repdte": "20071231",
+      "meta": {
+        "total": 8631,
+        "parameters": {
+          "filters": "REPDTE:20071231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8631
+    },
+    {
+      "repdte": "20080331",
+      "meta": {
+        "total": 8588,
+        "parameters": {
+          "filters": "REPDTE:20080331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8588
+    },
+    {
+      "repdte": "20080630",
+      "meta": {
+        "total": 8544,
+        "parameters": {
+          "filters": "REPDTE:20080630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8544
+    },
+    {
+      "repdte": "20080930",
+      "meta": {
+        "total": 8476,
+        "parameters": {
+          "filters": "REPDTE:20080930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8476
+    },
+    {
+      "repdte": "20081231",
+      "meta": {
+        "total": 8395,
+        "parameters": {
+          "filters": "REPDTE:20081231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8395
+    },
+    {
+      "repdte": "20090331",
+      "meta": {
+        "total": 8337,
+        "parameters": {
+          "filters": "REPDTE:20090331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8337
+    },
+    {
+      "repdte": "20090630",
+      "meta": {
+        "total": 8286,
+        "parameters": {
+          "filters": "REPDTE:20090630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8286
+    },
+    {
+      "repdte": "20090930",
+      "meta": {
+        "total": 8190,
+        "parameters": {
+          "filters": "REPDTE:20090930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8190
+    },
+    {
+      "repdte": "20091231",
+      "meta": {
+        "total": 8103,
+        "parameters": {
+          "filters": "REPDTE:20091231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8103
+    },
+    {
+      "repdte": "20100331",
+      "meta": {
+        "total": 8024,
+        "parameters": {
+          "filters": "REPDTE:20100331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 8024
+    },
+    {
+      "repdte": "20100630",
+      "meta": {
+        "total": 7922,
+        "parameters": {
+          "filters": "REPDTE:20100630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7922
+    },
+    {
+      "repdte": "20100930",
+      "meta": {
+        "total": 7852,
+        "parameters": {
+          "filters": "REPDTE:20100930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7852
+    },
+    {
+      "repdte": "20101231",
+      "meta": {
+        "total": 7747,
+        "parameters": {
+          "filters": "REPDTE:20101231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7747
+    },
+    {
+      "repdte": "20110331",
+      "meta": {
+        "total": 7663,
+        "parameters": {
+          "filters": "REPDTE:20110331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7663
+    },
+    {
+      "repdte": "20110630",
+      "meta": {
+        "total": 7601,
+        "parameters": {
+          "filters": "REPDTE:20110630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7601
+    },
+    {
+      "repdte": "20110930",
+      "meta": {
+        "total": 7523,
+        "parameters": {
+          "filters": "REPDTE:20110930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7523
+    },
+    {
+      "repdte": "20111231",
+      "meta": {
+        "total": 7443,
+        "parameters": {
+          "filters": "REPDTE:20111231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7443
+    },
+    {
+      "repdte": "20120331",
+      "meta": {
+        "total": 7394,
+        "parameters": {
+          "filters": "REPDTE:20120331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7394
+    },
+    {
+      "repdte": "20120630",
+      "meta": {
+        "total": 7331,
+        "parameters": {
+          "filters": "REPDTE:20120630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7331
+    },
+    {
+      "repdte": "20120930",
+      "meta": {
+        "total": 7266,
+        "parameters": {
+          "filters": "REPDTE:20120930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7266
+    },
+    {
+      "repdte": "20121231",
+      "meta": {
+        "total": 7166,
+        "parameters": {
+          "filters": "REPDTE:20121231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7166
+    },
+    {
+      "repdte": "20130331",
+      "meta": {
+        "total": 7101,
+        "parameters": {
+          "filters": "REPDTE:20130331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7101
+    },
+    {
+      "repdte": "20130630",
+      "meta": {
+        "total": 7022,
+        "parameters": {
+          "filters": "REPDTE:20130630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 7022
+    },
+    {
+      "repdte": "20130930",
+      "meta": {
+        "total": 6972,
+        "parameters": {
+          "filters": "REPDTE:20130930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6972
+    },
+    {
+      "repdte": "20131231",
+      "meta": {
+        "total": 6894,
+        "parameters": {
+          "filters": "REPDTE:20131231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6894
+    },
+    {
+      "repdte": "20140331",
+      "meta": {
+        "total": 6812,
+        "parameters": {
+          "filters": "REPDTE:20140331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6812
+    },
+    {
+      "repdte": "20140630",
+      "meta": {
+        "total": 6738,
+        "parameters": {
+          "filters": "REPDTE:20140630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6738
+    },
+    {
+      "repdte": "20140930",
+      "meta": {
+        "total": 6668,
+        "parameters": {
+          "filters": "REPDTE:20140930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6668
+    },
+    {
+      "repdte": "20141231",
+      "meta": {
+        "total": 6587,
+        "parameters": {
+          "filters": "REPDTE:20141231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6587
+    },
+    {
+      "repdte": "20150331",
+      "meta": {
+        "total": 6496,
+        "parameters": {
+          "filters": "REPDTE:20150331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6496
+    },
+    {
+      "repdte": "20150630",
+      "meta": {
+        "total": 6425,
+        "parameters": {
+          "filters": "REPDTE:20150630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6425
+    },
+    {
+      "repdte": "20150930",
+      "meta": {
+        "total": 6345,
+        "parameters": {
+          "filters": "REPDTE:20150930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6345
+    },
+    {
+      "repdte": "20151231",
+      "meta": {
+        "total": 6255,
+        "parameters": {
+          "filters": "REPDTE:20151231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6255
+    },
+    {
+      "repdte": "20160331",
+      "meta": {
+        "total": 6193,
+        "parameters": {
+          "filters": "REPDTE:20160331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6193
+    },
+    {
+      "repdte": "20160630",
+      "meta": {
+        "total": 6129,
+        "parameters": {
+          "filters": "REPDTE:20160630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6129
+    },
+    {
+      "repdte": "20160930",
+      "meta": {
+        "total": 6051,
+        "parameters": {
+          "filters": "REPDTE:20160930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 6051
+    },
+    {
+      "repdte": "20161231",
+      "meta": {
+        "total": 5983,
+        "parameters": {
+          "filters": "REPDTE:20161231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5983
+    },
+    {
+      "repdte": "20170331",
+      "meta": {
+        "total": 5925,
+        "parameters": {
+          "filters": "REPDTE:20170331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5925
+    },
+    {
+      "repdte": "20170630",
+      "meta": {
+        "total": 5856,
+        "parameters": {
+          "filters": "REPDTE:20170630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5856
+    },
+    {
+      "repdte": "20170930",
+      "meta": {
+        "total": 5806,
+        "parameters": {
+          "filters": "REPDTE:20170930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5806
+    },
+    {
+      "repdte": "20171231",
+      "meta": {
+        "total": 5738,
+        "parameters": {
+          "filters": "REPDTE:20171231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5738
+    },
+    {
+      "repdte": "20180331",
+      "meta": {
+        "total": 5674,
+        "parameters": {
+          "filters": "REPDTE:20180331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5674
+    },
+    {
+      "repdte": "20180630",
+      "meta": {
+        "total": 5610,
+        "parameters": {
+          "filters": "REPDTE:20180630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5610
+    },
+    {
+      "repdte": "20180930",
+      "meta": {
+        "total": 5544,
+        "parameters": {
+          "filters": "REPDTE:20180930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5544
+    },
+    {
+      "repdte": "20181231",
+      "meta": {
+        "total": 5473,
+        "parameters": {
+          "filters": "REPDTE:20181231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5473
+    },
+    {
+      "repdte": "20190331",
+      "meta": {
+        "total": 5428,
+        "parameters": {
+          "filters": "REPDTE:20190331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5428
+    },
+    {
+      "repdte": "20190630",
+      "meta": {
+        "total": 5369,
+        "parameters": {
+          "filters": "REPDTE:20190630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5369
+    },
+    {
+      "repdte": "20190930",
+      "meta": {
+        "total": 5325,
+        "parameters": {
+          "filters": "REPDTE:20190930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5325
+    },
+    {
+      "repdte": "20191231",
+      "meta": {
+        "total": 5244,
+        "parameters": {
+          "filters": "REPDTE:20191231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5244
+    },
+    {
+      "repdte": "20200331",
+      "meta": {
+        "total": 5182,
+        "parameters": {
+          "filters": "REPDTE:20200331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5182
+    },
+    {
+      "repdte": "20200630",
+      "meta": {
+        "total": 5131,
+        "parameters": {
+          "filters": "REPDTE:20200630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5131
+    },
+    {
+      "repdte": "20200930",
+      "meta": {
+        "total": 5098,
+        "parameters": {
+          "filters": "REPDTE:20200930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5098
+    },
+    {
+      "repdte": "20201231",
+      "meta": {
+        "total": 5067,
+        "parameters": {
+          "filters": "REPDTE:20201231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5067
+    },
+    {
+      "repdte": "20210331",
+      "meta": {
+        "total": 5044,
+        "parameters": {
+          "filters": "REPDTE:20210331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5044
+    },
+    {
+      "repdte": "20210630",
+      "meta": {
+        "total": 5015,
+        "parameters": {
+          "filters": "REPDTE:20210630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 5015
+    },
+    {
+      "repdte": "20210930",
+      "meta": {
+        "total": 4979,
+        "parameters": {
+          "filters": "REPDTE:20210930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4979
+    },
+    {
+      "repdte": "20211231",
+      "meta": {
+        "total": 4904,
+        "parameters": {
+          "filters": "REPDTE:20211231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4904
+    },
+    {
+      "repdte": "20220331",
+      "meta": {
+        "total": 4861,
+        "parameters": {
+          "filters": "REPDTE:20220331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4861
+    },
+    {
+      "repdte": "20220630",
+      "meta": {
+        "total": 4838,
+        "parameters": {
+          "filters": "REPDTE:20220630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4838
+    },
+    {
+      "repdte": "20220930",
+      "meta": {
+        "total": 4813,
+        "parameters": {
+          "filters": "REPDTE:20220930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4813
+    },
+    {
+      "repdte": "20221231",
+      "meta": {
+        "total": 4773,
+        "parameters": {
+          "filters": "REPDTE:20221231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4773
+    },
+    {
+      "repdte": "20230331",
+      "meta": {
+        "total": 4740,
+        "parameters": {
+          "filters": "REPDTE:20230331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4740
+    },
+    {
+      "repdte": "20230630",
+      "meta": {
+        "total": 4714,
+        "parameters": {
+          "filters": "REPDTE:20230630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4714
+    },
+    {
+      "repdte": "20230930",
+      "meta": {
+        "total": 4686,
+        "parameters": {
+          "filters": "REPDTE:20230930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4686
+    },
+    {
+      "repdte": "20231231",
+      "meta": {
+        "total": 4658,
+        "parameters": {
+          "filters": "REPDTE:20231231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4658
+    },
+    {
+      "repdte": "20240331",
+      "meta": {
+        "total": 4640,
+        "parameters": {
+          "filters": "REPDTE:20240331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4640
+    },
+    {
+      "repdte": "20240630",
+      "meta": {
+        "total": 4610,
+        "parameters": {
+          "filters": "REPDTE:20240630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4610
+    },
+    {
+      "repdte": "20240930",
+      "meta": {
+        "total": 4589,
+        "parameters": {
+          "filters": "REPDTE:20240930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4589
+    },
+    {
+      "repdte": "20241231",
+      "meta": {
+        "total": 4560,
+        "parameters": {
+          "filters": "REPDTE:20241231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4560
+    },
+    {
+      "repdte": "20250331",
+      "meta": {
+        "total": 4536,
+        "parameters": {
+          "filters": "REPDTE:20250331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4536
+    },
+    {
+      "repdte": "20250630",
+      "meta": {
+        "total": 4494,
+        "parameters": {
+          "filters": "REPDTE:20250630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4494
+    },
+    {
+      "repdte": "20250930",
+      "meta": {
+        "total": 4452,
+        "parameters": {
+          "filters": "REPDTE:20250930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4452
+    },
+    {
+      "repdte": "20251231",
+      "meta": {
+        "total": 4411,
+        "parameters": {
+          "filters": "REPDTE:20251231",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4411
+    },
+    {
+      "repdte": "20260331",
+      "meta": {
+        "total": 4353,
+        "parameters": {
+          "filters": "REPDTE:20260331",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4353
+    },
+    {
+      "repdte": "20260630",
+      "meta": {
+        "total": 4314,
+        "parameters": {
+          "filters": "REPDTE:20260630",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4314
+    },
+    {
+      "repdte": "20260930",
+      "meta": {
+        "total": 4284,
+        "parameters": {
+          "filters": "REPDTE:20260930",
+          "fields": "CERT,REPDTE,RISDATE,ASSET,EQ,NETINC,DEP,BRO,CHBAL,NALNLS,NAASSET,NTLNLS,NTLNLSQ,LNRECONS,INTAN,EQR,ROA,ROAQ,DEPR,BROR,CHBALR,EEFFR,NAASSETR,NTLNLSCOR,NTLNLSCOQR,LNRECONSR,INTANR",
+          "limit": "10000",
+          "offset": "0"
+        },
+        "index": {
+          "name": "risview_20261119164126",
+          "createTimestamp": "2026-11-19T16:41:28Z"
+        }
+      },
+      "n": 4284
+    }
+  ],
+  "files": [
+    {
+      "path": "data/raw/failures.csv",
+      "relative_to_dest": "failures.csv",
+      "sha256": "ea08e3a1d9a3ad9a6b821e6cb069e1f11114d4d5224af4bc388247d383448470",
+      "bytes": 473243
+    },
+    {
+      "path": "data/raw/financials.csv",
+      "relative_to_dest": "financials.csv",
+      "sha256": "1f6e551016808bbe9fed51551345f2e3cdd6ea06776ae2e11a2993f06423ad06",
+      "bytes": 332811319
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19920331.csv",
+      "relative_to_dest": "financials_quarters/financials_19920331.csv",
+      "sha256": "ca6328e765bdedecd228db04e2d14a35ee2545fb05bb157947735eb3dd9443e6",
+      "bytes": 3984345
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19920630.csv",
+      "relative_to_dest": "financials_quarters/financials_19920630.csv",
+      "sha256": "2fd952bc461e52a0550300d8412272a6265ffca1e25ef0fd53656a28d305cf08",
+      "bytes": 3974248
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19920930.csv",
+      "relative_to_dest": "financials_quarters/financials_19920930.csv",
+      "sha256": "79d8d221099e9aad9dd7a58e85a32db61478f7dc04e99e13e99749f314dcc0bd",
+      "bytes": 3949055
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19921231.csv",
+      "relative_to_dest": "financials_quarters/financials_19921231.csv",
+      "sha256": "f86ad03f0193943445923e62210e7d1c6d6dfa036132915f490473078952afde",
+      "bytes": 3912763
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19930331.csv",
+      "relative_to_dest": "financials_quarters/financials_19930331.csv",
+      "sha256": "5b1a8bcf250fd54fd5ae3bd690402ad4ae3afe64d8afb02152b619dc9f3f6bad",
+      "bytes": 3822890
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19930630.csv",
+      "relative_to_dest": "financials_quarters/financials_19930630.csv",
+      "sha256": "4ffae93e078566d22fa43f9b9386b102d7607960a68954806475efe81d23cd1a",
+      "bytes": 3802830
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19930930.csv",
+      "relative_to_dest": "financials_quarters/financials_19930930.csv",
+      "sha256": "99f1fbaf61c966ac428de6665b57d0329e1c1da0ea7e85d8546494d5d32299bc",
+      "bytes": 3771236
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19931231.csv",
+      "relative_to_dest": "financials_quarters/financials_19931231.csv",
+      "sha256": "64ae74d4f475d30c52159e81d4f50cff0dc6d7e4ede0559ea78d24809de6c31a",
+      "bytes": 3738517
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19940331.csv",
+      "relative_to_dest": "financials_quarters/financials_19940331.csv",
+      "sha256": "0355a25336a74edae7c34a3e06253361463a59a5f7539255b5624284f5e679f5",
+      "bytes": 3648562
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19940630.csv",
+      "relative_to_dest": "financials_quarters/financials_19940630.csv",
+      "sha256": "76202d9ec2916a1cf5ac73d0dce9c8dc8bf1fb004d21aa7c724a14c479ed788b",
+      "bytes": 3621531
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19940930.csv",
+      "relative_to_dest": "financials_quarters/financials_19940930.csv",
+      "sha256": "0a1638ec80ce9e27618c256dd114a1bda3720054ce69edf3e26b654281d82b2e",
+      "bytes": 3585539
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19941231.csv",
+      "relative_to_dest": "financials_quarters/financials_19941231.csv",
+      "sha256": "eb4b5166f596f10f690dac59370623e914e9251753291dc360402842a60b6b00",
+      "bytes": 3550599
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19950331.csv",
+      "relative_to_dest": "financials_quarters/financials_19950331.csv",
+      "sha256": "532339b27c62367fc687ef6ca9332df4f68db4543b9d2f2634ba6a2fc8e71d19",
+      "bytes": 3437809
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19950630.csv",
+      "relative_to_dest": "financials_quarters/financials_19950630.csv",
+      "sha256": "ba9ada6a8cde6840703118fbe40cf3f8f3dfb683acb843d48bdfb074410b0a4e",
+      "bytes": 3432953
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19950930.csv",
+      "relative_to_dest": "financials_quarters/financials_19950930.csv",
+      "sha256": "e74cbc67ea7b740df660a03ee249e272fad5572fd31f3d9e01c14c1501f3a861",
+      "bytes": 3407357
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19951231.csv",
+      "relative_to_dest": "financials_quarters/financials_19951231.csv",
+      "sha256": "36fe05042ab4079251eaf06e57b05844b382be226d541c2f6abbf46fd9c744cb",
+      "bytes": 3382021
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19960331.csv",
+      "relative_to_dest": "financials_quarters/financials_19960331.csv",
+      "sha256": "2a36d0556f167fb5bc64247dd4d3ec3726bdaf1bbb29ea579e4671071a21c3bc",
+      "bytes": 3309704
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19960630.csv",
+      "relative_to_dest": "financials_quarters/financials_19960630.csv",
+      "sha256": "219d6f0419346c5c3b45bdba3e38d773e7d0068e133aa2d5e50062550d912b7f",
+      "bytes": 3284128
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19960930.csv",
+      "relative_to_dest": "financials_quarters/financials_19960930.csv",
+      "sha256": "5c76362577064b037bf5dfcff0fdfe2bd9db65bd73958b66c040bb7ed6f29acf",
+      "bytes": 3262763
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19961231.csv",
+      "relative_to_dest": "financials_quarters/financials_19961231.csv",
+      "sha256": "59c7a2d1c9dfc844ec5a8d100c2dfe0f4b096df27fcc557c0cd3988da52d403b",
+      "bytes": 3293827
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19970331.csv",
+      "relative_to_dest": "financials_quarters/financials_19970331.csv",
+      "sha256": "c57231eb268b0961208c979e90082166054e75eb835f06dc73e0b718b61af8b9",
+      "bytes": 3185718
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19970630.csv",
+      "relative_to_dest": "financials_quarters/financials_19970630.csv",
+      "sha256": "7de5a668849eb2dd6c9dd514318f311ca58da55be4e7556f952ad5fb55220151",
+      "bytes": 3155906
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19970930.csv",
+      "relative_to_dest": "financials_quarters/financials_19970930.csv",
+      "sha256": "bc051f92b2739539d0e740f2905437e7326afbd327c45f12b748ab90ed504a81",
+      "bytes": 3128786
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19971231.csv",
+      "relative_to_dest": "financials_quarters/financials_19971231.csv",
+      "sha256": "57cba4cdb47dc7ff4c6f09d65de1715749116cf4faf92738445e9f46b30c94d3",
+      "bytes": 3108933
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19980331.csv",
+      "relative_to_dest": "financials_quarters/financials_19980331.csv",
+      "sha256": "663df22bbf71010bcb6ccb11815be91ac3dbfc3e635563d7a1caa132047fe6cb",
+      "bytes": 3035423
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19980630.csv",
+      "relative_to_dest": "financials_quarters/financials_19980630.csv",
+      "sha256": "8846c93aa935e6d82ea62fac31b1d7a419803bf9756a6c13887727bdd7474bfe",
+      "bytes": 3033629
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19980930.csv",
+      "relative_to_dest": "financials_quarters/financials_19980930.csv",
+      "sha256": "b8777963f9342e49f141d138878957526ea8730473e53d463e510d8b3da769c3",
+      "bytes": 3015705
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19981231.csv",
+      "relative_to_dest": "financials_quarters/financials_19981231.csv",
+      "sha256": "d6aaad8228928d739def87abab1c337953f410c056c53e683b154b43630260ec",
+      "bytes": 2977765
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19990331.csv",
+      "relative_to_dest": "financials_quarters/financials_19990331.csv",
+      "sha256": "60864a54abd1b4e913b43edbad56f3c084a3dfc79dc275458dd1c55d61567072",
+      "bytes": 2920245
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19990630.csv",
+      "relative_to_dest": "financials_quarters/financials_19990630.csv",
+      "sha256": "8e692e276a5ea72400c7c18a457cacbc43d7dbf23038c5da3b720445581edfea",
+      "bytes": 2919978
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19990930.csv",
+      "relative_to_dest": "financials_quarters/financials_19990930.csv",
+      "sha256": "43b67a4bdc2ec7935fd026dc170d012f5b34ca928ab967a75e1bb57fe36971f6",
+      "bytes": 2913231
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_19991231.csv",
+      "relative_to_dest": "financials_quarters/financials_19991231.csv",
+      "sha256": "7b7a1d9ecc2c27e600733a634893bd7d76331ac7ac20f2159bd4899bc296285c",
+      "bytes": 2907172
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20000331.csv",
+      "relative_to_dest": "financials_quarters/financials_20000331.csv",
+      "sha256": "ad9558550968ad4dec945005631af54e3674d398a3e3383c897bab822829ca08",
+      "bytes": 2850487
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20000630.csv",
+      "relative_to_dest": "financials_quarters/financials_20000630.csv",
+      "sha256": "570e89a98c305e989ea6730853bb5d683265a978fbf20eee4607689b2007224b",
+      "bytes": 2856510
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20000930.csv",
+      "relative_to_dest": "financials_quarters/financials_20000930.csv",
+      "sha256": "8e5abf3063e8130b9c00b3d532963e2b334d9a8a25798480ed85714cbc2a306e",
+      "bytes": 2833409
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20001231.csv",
+      "relative_to_dest": "financials_quarters/financials_20001231.csv",
+      "sha256": "3adbe9e027f3fe59ab679f0cb9f1f9d94dd6b9b48e9ca1da9c5d36e93c0554ca",
+      "bytes": 2818342
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20010331.csv",
+      "relative_to_dest": "financials_quarters/financials_20010331.csv",
+      "sha256": "d8aecd6b41c93628f4e772696ce8d8ae50e38dbead0b8457dbc08a04af3b2e6d",
+      "bytes": 2768548
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20010630.csv",
+      "relative_to_dest": "financials_quarters/financials_20010630.csv",
+      "sha256": "50e7d6469ea5c4cc036f7b5e4666d884ea4a45a35e2448cfcbce94395eace757",
+      "bytes": 2767643
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20010930.csv",
+      "relative_to_dest": "financials_quarters/financials_20010930.csv",
+      "sha256": "7d9cd345d330eb5202ead13835256a7d15ea550931737d369fbce94967f40744",
+      "bytes": 2768509
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20011231.csv",
+      "relative_to_dest": "financials_quarters/financials_20011231.csv",
+      "sha256": "eb5aae3704a17b1c037577532fbfe0526c263b917d3e5d10113512acb544a201",
+      "bytes": 2753865
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20020331.csv",
+      "relative_to_dest": "financials_quarters/financials_20020331.csv",
+      "sha256": "cbd247e4074360d4f97c8a3fd531a34dcc4e293f5bc7362d379a55c1d0be7205",
+      "bytes": 2701311
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20020630.csv",
+      "relative_to_dest": "financials_quarters/financials_20020630.csv",
+      "sha256": "3030b37c5c08a70ca8b9aaaeceac42f6ff1453e408fd762d416ac17f58f4e8ac",
+      "bytes": 2704142
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20020930.csv",
+      "relative_to_dest": "financials_quarters/financials_20020930.csv",
+      "sha256": "4f585eef49a3c2d6d677a2e7ea607616ed58b80e05bcdfd627058f849ed71cd9",
+      "bytes": 2701936
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20021231.csv",
+      "relative_to_dest": "financials_quarters/financials_20021231.csv",
+      "sha256": "735af50768d01b88852cbe12d65ef9d54db7b3fb188fbce6dcb7ecf76ef7b82d",
+      "bytes": 2694443
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20030331.csv",
+      "relative_to_dest": "financials_quarters/financials_20030331.csv",
+      "sha256": "73cb887d41815caab1cf870e187b55cb54257edc842ba8a5bc89bc0f032c09e2",
+      "bytes": 2655386
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20030630.csv",
+      "relative_to_dest": "financials_quarters/financials_20030630.csv",
+      "sha256": "8280799dba894e432f7a95f8cb8e151ae80197db47e5f338b5f395ff5bc9c381",
+      "bytes": 2662989
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20030930.csv",
+      "relative_to_dest": "financials_quarters/financials_20030930.csv",
+      "sha256": "11a8417130c2b2a67645b4511468196566810a45b800f63a669a246d3a76775b",
+      "bytes": 2662962
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20031231.csv",
+      "relative_to_dest": "financials_quarters/financials_20031231.csv",
+      "sha256": "6bb88a6664b133c0a617322af8610ac15f6cd59cf998a008f4cb67688f715658",
+      "bytes": 2656792
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20040331.csv",
+      "relative_to_dest": "financials_quarters/financials_20040331.csv",
+      "sha256": "540c46a36c5a64054852ff5f95b3f5387b16fe014ccb614bc1be627db1c46321",
+      "bytes": 2609355
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20040630.csv",
+      "relative_to_dest": "financials_quarters/financials_20040630.csv",
+      "sha256": "20384a14877516dd6c4467ddf31118429f05523c449affe67c54d647c488ae9d",
+      "bytes": 2616175
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20040930.csv",
+      "relative_to_dest": "financials_quarters/financials_20040930.csv",
+      "sha256": "b8f51a696f1d92edb32e78d4d6ff7545ac1ca242e56548dba922b46225ea67ed",
+      "bytes": 2609727
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20041231.csv",
+      "relative_to_dest": "financials_quarters/financials_20041231.csv",
+      "sha256": "f9ba24e02c3110fef588e710ee8161288e8b74e900f8990768bc10a494858578",
+      "bytes": 2604237
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20050331.csv",
+      "relative_to_dest": "financials_quarters/financials_20050331.csv",
+      "sha256": "5d38d68235b9f10e7e4f0005266758800b744483c02b2ba4f8329f1cc7b71aea",
+      "bytes": 2562444
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20050630.csv",
+      "relative_to_dest": "financials_quarters/financials_20050630.csv",
+      "sha256": "882038d81e329030711fda9ebef647a7523809fb5ca3c794d48a7f7345e4f7b6",
+      "bytes": 2561567
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20050930.csv",
+      "relative_to_dest": "financials_quarters/financials_20050930.csv",
+      "sha256": "143179afb02b757565f451fdb95f06c0b17cd1f035cc9c54b3287f23f99476d0",
+      "bytes": 2568905
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20051231.csv",
+      "relative_to_dest": "financials_quarters/financials_20051231.csv",
+      "sha256": "e6da1477ed79352488a8e7a8dcd085f5032c98ea98587d3d5466da836f9dfa72",
+      "bytes": 2569732
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20060331.csv",
+      "relative_to_dest": "financials_quarters/financials_20060331.csv",
+      "sha256": "a1fbe87f53739e771ad2b7edc31a48cf6b20bbfcf083670e2b52ff539b474fa3",
+      "bytes": 2528070
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20060630.csv",
+      "relative_to_dest": "financials_quarters/financials_20060630.csv",
+      "sha256": "e184d02f4d8a74cf02a2d7465c7d22ad370d66949b7854d4b7f44091f5c4e3f5",
+      "bytes": 2543182
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20060930.csv",
+      "relative_to_dest": "financials_quarters/financials_20060930.csv",
+      "sha256": "41e547eeb78bde5def463c87e536988a3d5f60664070516559c1d1c715727d15",
+      "bytes": 2544095
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20061231.csv",
+      "relative_to_dest": "financials_quarters/financials_20061231.csv",
+      "sha256": "0b1e447b39c2d5e358533014ab7657a9dbbb8ea92c855b242be0fddf38a2143d",
+      "bytes": 2534625
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20070331.csv",
+      "relative_to_dest": "financials_quarters/financials_20070331.csv",
+      "sha256": "775c6b4905d742809584001b1faa39c5735591a4619642dd8984562731b3f46e",
+      "bytes": 2501141
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20070630.csv",
+      "relative_to_dest": "financials_quarters/financials_20070630.csv",
+      "sha256": "5eefba2a82049f0ea409ca663a3cd936c3913e9e39533156ae7bd8d1672078db",
+      "bytes": 2507669
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20070930.csv",
+      "relative_to_dest": "financials_quarters/financials_20070930.csv",
+      "sha256": "0dee5769a322d35dbacd0ced6c08b3877457e4442aaa92797e62ead4594f7d67",
+      "bytes": 2500521
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20071231.csv",
+      "relative_to_dest": "financials_quarters/financials_20071231.csv",
+      "sha256": "7286a3ae0044b179f065d4684ac40af3a65cfedd92e06cc618d4460093a4e3e3",
+      "bytes": 2505959
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20080331.csv",
+      "relative_to_dest": "financials_quarters/financials_20080331.csv",
+      "sha256": "d605d546cb8d6c420aa9d7511b555d0130db63fae329bcc8660024b68a09406f",
+      "bytes": 2472491
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20080630.csv",
+      "relative_to_dest": "financials_quarters/financials_20080630.csv",
+      "sha256": "768fa54bc7ff99f848fda582e64cfabd0e993d55caef36963840bb743030d6d6",
+      "bytes": 2482630
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20080930.csv",
+      "relative_to_dest": "financials_quarters/financials_20080930.csv",
+      "sha256": "b3ab30c58e2cd0cc8c852704adf1ee769fc1c77b612c5d25fb39404a30023c2f",
+      "bytes": 2465536
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20081231.csv",
+      "relative_to_dest": "financials_quarters/financials_20081231.csv",
+      "sha256": "858600d698ffb24834f75b2fbeb1fe62fe349223bbebbccc15af6e07d85787a4",
+      "bytes": 2460528
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20090331.csv",
+      "relative_to_dest": "financials_quarters/financials_20090331.csv",
+      "sha256": "6c0b8fa08f14ef5809dd25fe66163ded57b8e80dcfae5eb3009a8c6a7590016f",
+      "bytes": 2423614
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20090630.csv",
+      "relative_to_dest": "financials_quarters/financials_20090630.csv",
+      "sha256": "c8e4e9a331a683f6dbae7beb159ccbb58fe7113146e55fd9e1c345c0e302a8a3",
+      "bytes": 2426362
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20090930.csv",
+      "relative_to_dest": "financials_quarters/financials_20090930.csv",
+      "sha256": "9e47cfda3a47f8c6d815ea86914b846bbcc8ed1e7206fe7599d17d355193849f",
+      "bytes": 2408548
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20091231.csv",
+      "relative_to_dest": "financials_quarters/financials_20091231.csv",
+      "sha256": "903047102c69535f6e60d2af8fa5e6a93a7639214a5fcfdaa5eac6a12114c25e",
+      "bytes": 2391104
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20100331.csv",
+      "relative_to_dest": "financials_quarters/financials_20100331.csv",
+      "sha256": "73e7aca773bed698ec4636223b3530623a56121bbe4f88411f91421a95cacee1",
+      "bytes": 2341415
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20100630.csv",
+      "relative_to_dest": "financials_quarters/financials_20100630.csv",
+      "sha256": "cdf1d8efb86a2cd00039c7fb0a5e0a0b8ad8c6a49189972026f695141440a4c2",
+      "bytes": 2325055
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20100930.csv",
+      "relative_to_dest": "financials_quarters/financials_20100930.csv",
+      "sha256": "f2fce17acf355be334577a3fb2199680c76a3a1e0bb69dc5231162710c9b53ae",
+      "bytes": 2310544
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20101231.csv",
+      "relative_to_dest": "financials_quarters/financials_20101231.csv",
+      "sha256": "5ebd96116b7335fedce745ec5ac6b702b50365bfaf44abc091538235a0ceca4c",
+      "bytes": 2285231
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20110331.csv",
+      "relative_to_dest": "financials_quarters/financials_20110331.csv",
+      "sha256": "cec1f35753245b7b4e39b1a7063f38c1bbfe1239450ce756faa9c3a0c88942b7",
+      "bytes": 2235669
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20110630.csv",
+      "relative_to_dest": "financials_quarters/financials_20110630.csv",
+      "sha256": "8f4fe50b2e7c16a306bf1852a28c923d301b161b3fdc877ba624a7e413238bfc",
+      "bytes": 2229933
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20110930.csv",
+      "relative_to_dest": "financials_quarters/financials_20110930.csv",
+      "sha256": "d2c53ac4923acf8faa8c3aa86a077d3364753a4a642130ff285d3832b7d8ab13",
+      "bytes": 2213048
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20111231.csv",
+      "relative_to_dest": "financials_quarters/financials_20111231.csv",
+      "sha256": "48aa54c9c473dd2dd327d5817b944dbee13d026c02dc449218beb3afeca84340",
+      "bytes": 2193812
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20120331.csv",
+      "relative_to_dest": "financials_quarters/financials_20120331.csv",
+      "sha256": "d92b3325bec6c8828518bac72d63d259bb3c1cb797523fba3bc7c80c2e607a9a",
+      "bytes": 2155754
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20120630.csv",
+      "relative_to_dest": "financials_quarters/financials_20120630.csv",
+      "sha256": "058adbb6bb6bf3adc5ac30dd605f7d71e0996129faf7efc3d00e20ac0debd54b",
+      "bytes": 2148220
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20120930.csv",
+      "relative_to_dest": "financials_quarters/financials_20120930.csv",
+      "sha256": "d22636d6a860ed4dfce1516dade9c2c5c38cf5e7a4509f84937bc064bd51c0d6",
+      "bytes": 2135787
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20121231.csv",
+      "relative_to_dest": "financials_quarters/financials_20121231.csv",
+      "sha256": "aa1c7dba9ebcab787aece40bb7968492964eac829c09a1b68b56821ee7d4e699",
+      "bytes": 2110278
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20130331.csv",
+      "relative_to_dest": "financials_quarters/financials_20130331.csv",
+      "sha256": "d3670f1ccee45802847997df988b3c12e3daca9c61743c9c38fc62ccd85dc3f9",
+      "bytes": 2070311
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20130630.csv",
+      "relative_to_dest": "financials_quarters/financials_20130630.csv",
+      "sha256": "4c08df63bcc894957833b628cb0c1b5562160ea079439ff093258a5aa263de51",
+      "bytes": 2059052
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20130930.csv",
+      "relative_to_dest": "financials_quarters/financials_20130930.csv",
+      "sha256": "956066c132c93ddced7efc4ef045da2abd8c90067fd75e7a115de64a327732a1",
+      "bytes": 2047587
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20131231.csv",
+      "relative_to_dest": "financials_quarters/financials_20131231.csv",
+      "sha256": "67af71a408ffbf0c6161e7c7232fd0d9628a78239ae3b1b9dc2b4e2f410808f3",
+      "bytes": 2029307
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20140331.csv",
+      "relative_to_dest": "financials_quarters/financials_20140331.csv",
+      "sha256": "5be5f4849a493173a9f6819d258241584c72ed2b6bda70a16d21c1b3e5b03388",
+      "bytes": 1985449
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20140630.csv",
+      "relative_to_dest": "financials_quarters/financials_20140630.csv",
+      "sha256": "04eeb3f228ccd017fc6b2093c58f2afdb88e86170f3243d18bf42aecc40ff357",
+      "bytes": 1974028
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20140930.csv",
+      "relative_to_dest": "financials_quarters/financials_20140930.csv",
+      "sha256": "3cd2a58d12e682a15c5a7edec64cd0a6dded3ea111432b818b8823a81a7aac85",
+      "bytes": 1960750
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20141231.csv",
+      "relative_to_dest": "financials_quarters/financials_20141231.csv",
+      "sha256": "1095a547984b71246651408708918288a85c375c3d6555c19aabf2b8d538aa47",
+      "bytes": 1940592
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20150331.csv",
+      "relative_to_dest": "financials_quarters/financials_20150331.csv",
+      "sha256": "fb795274741dd79a32d0dd21cc25fb28c8322bbf296911d2535b6d654b8a11d3",
+      "bytes": 1894193
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20150630.csv",
+      "relative_to_dest": "financials_quarters/financials_20150630.csv",
+      "sha256": "0aa72ae46fb4cc59dfa3dc75aee9c30e77d8e4ef8fa6a5df30216684422bca80",
+      "bytes": 1884884
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20150930.csv",
+      "relative_to_dest": "financials_quarters/financials_20150930.csv",
+      "sha256": "b37cb42244a8a5c052e0a70911662c15d410089247234982f182e85003beaa7e",
+      "bytes": 1867413
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20151231.csv",
+      "relative_to_dest": "financials_quarters/financials_20151231.csv",
+      "sha256": "a6e9c41faebfc845c1c6a8c79b93fdd35496877ff18087b3e56d5573a695bdcb",
+      "bytes": 1846514
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20160331.csv",
+      "relative_to_dest": "financials_quarters/financials_20160331.csv",
+      "sha256": "7d3cec646d7a49291a14c0007e92cbba3858d9ff5a762de73fea6556ea82a177",
+      "bytes": 1811980
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20160630.csv",
+      "relative_to_dest": "financials_quarters/financials_20160630.csv",
+      "sha256": "387fcede381dcfaaa11fa2000ad59d63540f981e59391ccaaf9d09f636f18953",
+      "bytes": 1804264
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20160930.csv",
+      "relative_to_dest": "financials_quarters/financials_20160930.csv",
+      "sha256": "8d7ec81bfa591e639d3592bf308e4844728c2ed45d0bdbeac9fe622022f95235",
+      "bytes": 1785784
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20161231.csv",
+      "relative_to_dest": "financials_quarters/financials_20161231.csv",
+      "sha256": "d3db9eb39a888af9c60e516983e4cb8a32f1436e377654e72d8ccd458a7a4ef0",
+      "bytes": 1770488
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20170331.csv",
+      "relative_to_dest": "financials_quarters/financials_20170331.csv",
+      "sha256": "58b6ee015748daf261bcd24a5a0742c535a24e345e8d7dc5a01c3ec78dd5faf0",
+      "bytes": 1733755
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20170630.csv",
+      "relative_to_dest": "financials_quarters/financials_20170630.csv",
+      "sha256": "6ec4f25ac885b754acc3a9914ba786e8bc156acfa278670426f1c09809f97f15",
+      "bytes": 1726047
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20170930.csv",
+      "relative_to_dest": "financials_quarters/financials_20170930.csv",
+      "sha256": "f4314602e51da7329693a5d5f24f2d2b7d2c6439f648e9d8ebd24f93150b6c43",
+      "bytes": 1715207
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20171231.csv",
+      "relative_to_dest": "financials_quarters/financials_20171231.csv",
+      "sha256": "f787b844c02c1d5a5580c8409c2a8333fc16f8e55c07d129d875264aafb078eb",
+      "bytes": 1700280
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20180331.csv",
+      "relative_to_dest": "financials_quarters/financials_20180331.csv",
+      "sha256": "85bb2865d1abe894865f5d27f57494ff68834712c544636a9218231c53d7f4b7",
+      "bytes": 1662393
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20180630.csv",
+      "relative_to_dest": "financials_quarters/financials_20180630.csv",
+      "sha256": "bb20897adce300155373ad083c5605ed19c019ba67ddbec6f9b339847f665e9a",
+      "bytes": 1648743
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20180930.csv",
+      "relative_to_dest": "financials_quarters/financials_20180930.csv",
+      "sha256": "815849dc1d4bc7510030265f3d6fe81aceafed1ed2667c17723299621d62c89f",
+      "bytes": 1635268
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20181231.csv",
+      "relative_to_dest": "financials_quarters/financials_20181231.csv",
+      "sha256": "0b09b9023ecf6136cfbd4837d1d68b7a89e2336a4b2fc21526833330f9de93a0",
+      "bytes": 1619337
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20190331.csv",
+      "relative_to_dest": "financials_quarters/financials_20190331.csv",
+      "sha256": "23966dca060b9a2ccebb31bc8a0b6a238aeb948364142bc195e8c6c38e5226e8",
+      "bytes": 1585988
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20190630.csv",
+      "relative_to_dest": "financials_quarters/financials_20190630.csv",
+      "sha256": "da2ea16286857ddadd61b39fe13c256ad1884fb20fe1316d01b41a9c45e5b93d",
+      "bytes": 1578957
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20190930.csv",
+      "relative_to_dest": "financials_quarters/financials_20190930.csv",
+      "sha256": "c00585445a579b2f3f645da3869dbb846a964a7d6166b4ee62491c5da4b18914",
+      "bytes": 1570410
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20191231.csv",
+      "relative_to_dest": "financials_quarters/financials_20191231.csv",
+      "sha256": "4f5341f55d71ade21c666091302146b2ae3bb8b96a92c13f5be2137da9289f5c",
+      "bytes": 1550869
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20200331.csv",
+      "relative_to_dest": "financials_quarters/financials_20200331.csv",
+      "sha256": "ec2a838b00d4637960e2bbaa5ced5bcf1ee48103b51636b72da00d6e1611ba2f",
+      "bytes": 1514072
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20200630.csv",
+      "relative_to_dest": "financials_quarters/financials_20200630.csv",
+      "sha256": "2101dea205ef5c20e2a37c93b0e8d5dc075fb14507a2d6dfea4cdf802ea48c83",
+      "bytes": 1509147
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20200930.csv",
+      "relative_to_dest": "financials_quarters/financials_20200930.csv",
+      "sha256": "b5f95ccc2e11f4de3adb19b36fa3c35ed2978318d9506cf8c699084b3a9727bc",
+      "bytes": 1503211
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20201231.csv",
+      "relative_to_dest": "financials_quarters/financials_20201231.csv",
+      "sha256": "4ac507189fdacadcd7189040e2fe0fe16d66cacaacd7c97566dee04c76ff2d70",
+      "bytes": 1496220
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20210331.csv",
+      "relative_to_dest": "financials_quarters/financials_20210331.csv",
+      "sha256": "6ae2695547069b96d17c8b4327d4f1095790ae4dde019147d3ce6fa8a1a730ef",
+      "bytes": 1471315
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20210630.csv",
+      "relative_to_dest": "financials_quarters/financials_20210630.csv",
+      "sha256": "ece3d838d4a66a74b643c30e2335d5000fca66e09e5c3aa3c8731a1806c77328",
+      "bytes": 1469237
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20210930.csv",
+      "relative_to_dest": "financials_quarters/financials_20210930.csv",
+      "sha256": "aefff4b911c89a9405427b68211709b59ebbe6ea3974138b9fbf6021418bfcb3",
+      "bytes": 1462463
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20211231.csv",
+      "relative_to_dest": "financials_quarters/financials_20211231.csv",
+      "sha256": "fcf9cd65a10a5d53c4d760b46d68664c901ef599b9a35407485c3d05bc3fa965",
+      "bytes": 1441994
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20220331.csv",
+      "relative_to_dest": "financials_quarters/financials_20220331.csv",
+      "sha256": "eb490686898af23bb74893cb03afcae5d5962b4668501f3cefb345c65aab0de7",
+      "bytes": 1410211
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20220630.csv",
+      "relative_to_dest": "financials_quarters/financials_20220630.csv",
+      "sha256": "699304eafc6fbdb65f16e9ed10f1f921e359561899600c4c6aa4bc5983a24591",
+      "bytes": 1410699
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20220930.csv",
+      "relative_to_dest": "financials_quarters/financials_20220930.csv",
+      "sha256": "3895a4d45d87379b1cd28764048a4393e69459d73f7d2c15adc0f9f376c5af37",
+      "bytes": 1408544
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20221231.csv",
+      "relative_to_dest": "financials_quarters/financials_20221231.csv",
+      "sha256": "7cf95f7ce16c90b13b0f132f2d2aef03bcf0fcda2b85562814afcf5305895f48",
+      "bytes": 1402555
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20230331.csv",
+      "relative_to_dest": "financials_quarters/financials_20230331.csv",
+      "sha256": "071aa378b1cdc4f5cdeaea237ce9cf7d5e9cb61395a431fbfcb9cfdea7c0af76",
+      "bytes": 1378459
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20230630.csv",
+      "relative_to_dest": "financials_quarters/financials_20230630.csv",
+      "sha256": "cc2e0d5093ee62edae6dfc034029a9e2d3d13af2ebe4b013c1b284eb550d2dbc",
+      "bytes": 1379691
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20230930.csv",
+      "relative_to_dest": "financials_quarters/financials_20230930.csv",
+      "sha256": "a9bd444bc5cbb1d205e232ec78f96d87d6f0dca54de1e8953a104177957022a5",
+      "bytes": 1378170
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20231231.csv",
+      "relative_to_dest": "financials_quarters/financials_20231231.csv",
+      "sha256": "a0635389e4702e7c3152c80be60094304cea2952e11a14fd0fa8145fcea9ab12",
+      "bytes": 1376742
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20240331.csv",
+      "relative_to_dest": "financials_quarters/financials_20240331.csv",
+      "sha256": "d3747b05ce7a49deaf1c90207376ef26bedd6b1b763bd01eef46b953fdb11efb",
+      "bytes": 1357268
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20240630.csv",
+      "relative_to_dest": "financials_quarters/financials_20240630.csv",
+      "sha256": "ac345bf1c34186aca1b094a711ebc082f6809d49d87f23b15fee66800bf8c076",
+      "bytes": 1357152
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20240930.csv",
+      "relative_to_dest": "financials_quarters/financials_20240930.csv",
+      "sha256": "3e5e6ecc97fc90138ff12b3c8003e13fffeb80bbdf324f9d286337428163303e",
+      "bytes": 1357004
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20241231.csv",
+      "relative_to_dest": "financials_quarters/financials_20241231.csv",
+      "sha256": "0f4c910839fb8e257cda33469f8e6c7fdd8d0a32850c56dee435c004d46364e8",
+      "bytes": 1353866
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20250331.csv",
+      "relative_to_dest": "financials_quarters/financials_20250331.csv",
+      "sha256": "61eaab79893557f082e53eec93108b06eefd30bb9974d125fa1e401aa4f6c01e",
+      "bytes": 1330366
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20250630.csv",
+      "relative_to_dest": "financials_quarters/financials_20250630.csv",
+      "sha256": "3c45ce45b01aab54ffe76d2f5956112bc46115bb02ee48f395ac6f315f5e1a70",
+      "bytes": 1327567
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20250930.csv",
+      "relative_to_dest": "financials_quarters/financials_20250930.csv",
+      "sha256": "36e4e465b83c7a96e69b71912b2fdf28f338113c64e9834113f99db433c52c1c",
+      "bytes": 1318440
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20251231.csv",
+      "relative_to_dest": "financials_quarters/financials_20251231.csv",
+      "sha256": "4b19c676d98445a990c98574e6f925aba6b8cd6ea4802037d5a6f71aca25a00e",
+      "bytes": 1311489
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20260331.csv",
+      "relative_to_dest": "financials_quarters/financials_20260331.csv",
+      "sha256": "651f022743575d55a68d9fd7ac6a89cef7d8c529669cbe2f86624ab37c59edea",
+      "bytes": 1278607
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20260630.csv",
+      "relative_to_dest": "financials_quarters/financials_20260630.csv",
+      "sha256": "a8c90d601821c616f6b634016a894c3c00097c4b0df45d407ca69dcbb208d5d3",
+      "bytes": 1274266
+    },
+    {
+      "path": "data/raw/financials_quarters/financials_20260930.csv",
+      "relative_to_dest": "financials_quarters/financials_20260930.csv",
+      "sha256": "7230d99348fdc6458971173578f31a69dbdc3b6f1e61d70626a2dbff0ed5d7f3",
+      "bytes": 1269163
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Official extracts and derived panels are fetched locally; do not vendor them.
+data/raw/
+data/processed/
+data/tmp/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

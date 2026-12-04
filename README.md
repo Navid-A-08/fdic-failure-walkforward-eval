@@ -26,7 +26,19 @@ Cole and White (2012) is a scientific ancestor to cite (see [`CITATION.md`](CITA
 
 ## Results
 
-See [`reports/methods_and_results.md`](reports/methods_and_results.md) after the frozen confirmatory run. If official API access failed, that fact is documented there and in the review note; the tests still run on synthetic fixtures.
+Frozen confirmatory run, 60-day availability lag: 702,773 bank-origins across 99 forecast origins, with 2,275 failures in the 365-day window (prevalence 0.32%).
+
+| Model | PR-AUC (primary) | ROC-AUC (secondary) |
+| --- | --- | --- |
+| Ratio rule (baseline) | 0.030 | 0.931 |
+| L2 logistic | 0.196 | 0.911 |
+| LightGBM | 0.293 | 0.959 |
+
+<p align="center">
+  <img src="reports/figures/pr_curve_lag60.png" width="520" alt="Precision-recall curves for the ratio rule, logistic and LightGBM models at the 60-day lag">
+</p>
+
+Both learned models rank failures far above the 0.32% base rate, and LightGBM ranks best. The predeclared 45-day robustness check gives the same ordering. Results for the 2023 failures are mixed: at the 20:1 cost threshold, no model flagged Silicon Valley Bank, Signature or First Republic before they failed. Full tables, calibration and the 2023 case descriptions are in [`reports/methods_and_results.md`](reports/methods_and_results.md).
 
 ## How to run
 
